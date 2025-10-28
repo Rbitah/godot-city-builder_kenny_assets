@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cu0cj3fdqv4yf"]
+
+[ext_resource type="PackedScene" uid="uid://cpw23x5gjupws" path="res://models/road-bend-square.glb" id="1_qp4r2"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_xdy8b"]
+
+[resource]
+script = ExtResource("2_xdy8b")
+model = ExtResource("1_qp4r2")
+price = 100

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://b3n2cbqnrklt6"]
+
+[ext_resource type="PackedScene" uid="uid://b6sy7fto1oobh" path="res://models/road-split.glb" id="1_y634s"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_syhod"]
+
+[resource]
+script = ExtResource("2_syhod")
+model = ExtResource("1_y634s")
+price = 100

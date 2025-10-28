@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://bx1b6ujlhjeq6"]
+
+[ext_resource type="PackedScene" uid="uid://ujouhqc34tym" path="res://models/road-slant-barrier.glb" id="1_ikis0"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_tcnbt"]
+
+[resource]
+script = ExtResource("2_tcnbt")
+model = ExtResource("1_ikis0")
+price = 100

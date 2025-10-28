@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://breglqp1ql6ud"]
+
+[ext_resource type="PackedScene" uid="uid://qfl7u8yh8skh" path="res://models/road-roundabout.glb" id="1_v1aug"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_5x6th"]
+
+[resource]
+script = ExtResource("2_5x6th")
+model = ExtResource("1_v1aug")
+price = 100

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://oe7gitv8whxm"]
+
+[ext_resource type="PackedScene" uid="uid://1m3gqr2h3iij" path="res://models/light-square-double.glb" id="1_ptgm2"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_i044b"]
+
+[resource]
+script = ExtResource("2_i044b")
+model = ExtResource("1_ptgm2")
+price = 100

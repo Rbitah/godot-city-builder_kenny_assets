@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://d3xhsw50k3743"]
+
+[ext_resource type="PackedScene" uid="uid://l6yvu3c008nc" path="res://models/road-intersection-barrier.glb" id="1_20bcb"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_luufs"]
+
+[resource]
+script = ExtResource("2_luufs")
+model = ExtResource("1_20bcb")
+price = 100

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cryohwrbja5bg"]
+
+[ext_resource type="PackedScene" uid="uid://dpkwos6fb2i6a" path="res://models/low-detail-building-i.glb" id="1_p6ad1"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_rl0hn"]
+
+[resource]
+script = ExtResource("2_rl0hn")
+model = ExtResource("1_p6ad1")
+price = 100

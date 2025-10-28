@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://ctcklyr8680w2"]
+
+[ext_resource type="PackedScene" uid="uid://bip4k4qb7ej6c" path="res://models/construction-cone.glb" id="1_73wpp"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_h8xho"]
+
+[resource]
+script = ExtResource("2_h8xho")
+model = ExtResource("1_73wpp")
+price = 100

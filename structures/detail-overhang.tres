@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://dq374wajol8i4"]
+
+[ext_resource type="PackedScene" uid="uid://c7a76xd2rqyic" path="res://models/detail-overhang.glb" id="1_81djb"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_hc5j6"]
+
+[resource]
+script = ExtResource("2_hc5j6")
+model = ExtResource("1_81djb")
+price = 100

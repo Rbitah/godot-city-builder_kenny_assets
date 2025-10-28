@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cj2j34lyo16s5"]
+
+[ext_resource type="PackedScene" uid="uid://b1hp8074s4uw" path="res://models/road-driveway-double.glb" id="1_sc7jk"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_rdgjd"]
+
+[resource]
+script = ExtResource("2_rdgjd")
+model = ExtResource("1_sc7jk")
+price = 100

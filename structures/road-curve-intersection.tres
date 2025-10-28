@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://jgew4fj5sel1"]
+
+[ext_resource type="PackedScene" uid="uid://dcrx13bnl2s8f" path="res://models/road-curve-intersection.glb" id="1_r6cls"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_sio2x"]
+
+[resource]
+script = ExtResource("2_sio2x")
+model = ExtResource("1_r6cls")
+price = 100

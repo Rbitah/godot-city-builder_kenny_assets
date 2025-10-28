@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cevxxx6yl35f1"]
+
+[ext_resource type="PackedScene" uid="uid://dltu5pmf4varl" path="res://models/tile-slant.glb" id="1_bgqrh"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_4dqmh"]
+
+[resource]
+script = ExtResource("2_4dqmh")
+model = ExtResource("1_bgqrh")
+price = 100

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cten6qxw5unov"]
+
+[ext_resource type="PackedScene" uid="uid://cf8bcjsejegsi" path="res://models/detail-awning.glb" id="1_yno0s"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_te7tx"]
+
+[resource]
+script = ExtResource("2_te7tx")
+model = ExtResource("1_yno0s")
+price = 100

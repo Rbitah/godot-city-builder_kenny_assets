@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://ba4br0njipno4"]
+
+[ext_resource type="PackedScene" uid="uid://d2khytxmkxb6l" path="res://models/road-slant-flat-curve.glb" id="1_l2x8v"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_wlsmd"]
+
+[resource]
+script = ExtResource("2_wlsmd")
+model = ExtResource("1_l2x8v")
+price = 100

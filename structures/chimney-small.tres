@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://bm80l1lko52j5"]
+
+[ext_resource type="PackedScene" uid="uid://m2uueifto2qq" path="res://models/chimney-small.glb" id="1_mf7ut"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_oomnr"]
+
+[resource]
+script = ExtResource("2_oomnr")
+model = ExtResource("1_mf7ut")
+price = 100

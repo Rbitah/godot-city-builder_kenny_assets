@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://co0nrh7nwvybv"]
+
+[ext_resource type="PackedScene" uid="uid://dbhxu6memg1ep" path="res://models/road-bend-sidewalk.glb" id="1_yvtog"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_igm5e"]
+
+[resource]
+script = ExtResource("2_igm5e")
+model = ExtResource("1_yvtog")
+price = 100

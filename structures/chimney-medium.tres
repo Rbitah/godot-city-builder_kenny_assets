@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://d0r5t071emcvo"]
+
+[ext_resource type="PackedScene" uid="uid://cx7v4fr4rh8fl" path="res://models/chimney-medium.glb" id="1_jvpcq"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_kv10a"]
+
+[resource]
+script = ExtResource("2_kv10a")
+model = ExtResource("1_jvpcq")
+price = 100

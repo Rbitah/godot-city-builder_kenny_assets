@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://ddwb3vxuhex2u"]
+
+[ext_resource type="PackedScene" uid="uid://c5iplsexhlcbc" path="res://models/sign-highway.glb" id="1_iv5jh"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_3bqiq"]
+
+[resource]
+script = ExtResource("2_3bqiq")
+model = ExtResource("1_iv5jh")
+price = 100

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://bsvjgedeyuhx0"]
+
+[ext_resource type="PackedScene" uid="uid://c7wppmaerh63t" path="res://models/road-straight-barrier-end.glb" id="1_juxts"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_0p460"]
+
+[resource]
+script = ExtResource("2_0p460")
+model = ExtResource("1_juxts")
+price = 100

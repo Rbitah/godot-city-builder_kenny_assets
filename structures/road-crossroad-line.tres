@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://cy7e1axden5vi"]
+
+[ext_resource type="PackedScene" uid="uid://btnlannvwn55s" path="res://models/road-crossroad-line.glb" id="1_jbnjq"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_voptj"]
+
+[resource]
+script = ExtResource("2_voptj")
+model = ExtResource("1_jbnjq")
+price = 100

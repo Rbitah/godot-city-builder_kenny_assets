@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://dygj8apictjn2"]
+
+[ext_resource type="PackedScene" uid="uid://bl8uixvu0i2jk" path="res://models/light-curved-double.glb" id="1_rbd64"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_mgpjp"]
+
+[resource]
+script = ExtResource("2_mgpjp")
+model = ExtResource("1_rbd64")
+price = 100

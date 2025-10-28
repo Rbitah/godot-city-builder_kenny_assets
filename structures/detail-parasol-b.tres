@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://chqh5k5rtl1pi"]
+
+[ext_resource type="PackedScene" uid="uid://dhlu3hgqhgpud" path="res://models/detail-parasol-b.glb" id="1_yaoab"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_brdpt"]
+
+[resource]
+script = ExtResource("2_brdpt")
+model = ExtResource("1_yaoab")
+price = 100

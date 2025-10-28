@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://tmmx8ocpntjm"]
+
+[ext_resource type="PackedScene" uid="uid://3yyjd4511kmp" path="res://models/building-c.glb" id="1_d1vju"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_ui72b"]
+
+[resource]
+script = ExtResource("2_ui72b")
+model = ExtResource("1_d1vju")
+price = 100

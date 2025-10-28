@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://bgqrc1gulpd1h"]
+
+[ext_resource type="PackedScene" uid="uid://bru0vlvbri3ql" path="res://models/road-slant-high.glb" id="1_8lbe3"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_fivdx"]
+
+[resource]
+script = ExtResource("2_fivdx")
+model = ExtResource("1_8lbe3")
+price = 100

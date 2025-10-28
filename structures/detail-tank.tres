@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://dwmlm8xv1g1st"]
+
+[ext_resource type="PackedScene" uid="uid://blmi02yjb17rb" path="res://models/detail-tank.glb" id="1_dkhic"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_kbuwa"]
+
+[resource]
+script = ExtResource("2_kbuwa")
+model = ExtResource("1_dkhic")
+price = 100

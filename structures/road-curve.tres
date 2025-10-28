@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://erq2l31nlbyj"]
+
+[ext_resource type="PackedScene" uid="uid://c80q605f7w7pl" path="res://models/road-curve.glb" id="1_d2cmt"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_1hhxm"]
+
+[resource]
+script = ExtResource("2_1hhxm")
+model = ExtResource("1_d2cmt")
+price = 100

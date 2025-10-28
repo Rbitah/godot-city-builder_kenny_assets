@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://db57subxnf6eq"]
+
+[ext_resource type="PackedScene" uid="uid://bhe3pyarei1t7" path="res://models/road-side-exit.glb" id="1_ix3yy"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_5h22a"]
+
+[resource]
+script = ExtResource("2_5h22a")
+model = ExtResource("1_ix3yy")
+price = 100

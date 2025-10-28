@@ -1,0 +1,13 @@
+[gd_scene load_steps=3 format=3 uid="uid://ca3ohj7uijb1w"]
+
+[ext_resource type="Script" uid="uid://cpg30fyrk32fp" path="res://city.gd" id="1_hpa3k"]
+
+[sub_resource type="MeshLibrary" id="MeshLibrary_hpa3k"]
+
+[node name="City" type="Node3D"]
+script = ExtResource("1_hpa3k")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+
+[node name="GridMap" type="GridMap" parent="."]
+mesh_library = SubResource("MeshLibrary_hpa3k")

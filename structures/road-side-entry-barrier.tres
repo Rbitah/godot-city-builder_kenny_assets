@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Structure" load_steps=3 format=3 uid="uid://d06lj3icwj08m"]
+
+[ext_resource type="PackedScene" uid="uid://bw3dvl74c43kt" path="res://models/road-side-entry-barrier.glb" id="1_54hid"]
+[ext_resource type="Script" uid="uid://b4i7dfy6u3e8w" path="res://scripts/structure.gd" id="2_fcm0b"]
+
+[resource]
+script = ExtResource("2_fcm0b")
+model = ExtResource("1_54hid")
+price = 100
